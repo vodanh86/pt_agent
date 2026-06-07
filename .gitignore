@@ -1,0 +1,24 @@
+# Env files chứa secrets — KHÔNG commit
+.env
+**/.env
+!**/.env.example
+
+# Zalo session credentials
+**/credentials.json
+**/cookies.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Docker volumes / build artifacts
+pgdata/
+
+# OS
+.DS_Store
